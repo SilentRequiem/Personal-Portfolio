@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Michael Amoo, Hampton University Cyber Security student. Explore cybersecurity labs, CodePath Honors, software projects, and résumé." />
   <title>Michael Amoo — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
@@ -30,8 +31,8 @@
   <a href="#activities">Activities</a>
   <a href="#skills">Skills</a>
   <a href="#projects">Projects</a>
-  <a href="Etc/MAres.pdf" target="_blank" rel="noreferrer">Resume</a>
-  <a href="https://github.com/SilentRequiem/HU-CSC-Work" target="_blank" rel="noreferrer">Coursework</a>
+  <a href="Etc/MAres.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+  <a href="https://github.com/SilentRequiem/HU-CSC-Work" target="_blank" rel="noopener noreferrer">Coursework</a>
 </nav>
 
     <button id="soundToggle" class="sound-btn" aria-pressed="false" aria-label="Toggle background music">🔈</button>
@@ -44,16 +45,22 @@
         <img class="headshot" src="img/intro/michael_headshot.jpg" alt="Michael Amoo headshot" />
         <div class="intro-copy">
           <h1>Michael Amoo</h1>
-          <p class=>Cyber Security Major • Hampton University • Grad May 2028</p>
+          <p class="muted">Cyber Security, Computer Science Track · Hampton University · Expected May 2028</p>
           <ul class="contact">
-            <li>Cell: (757) 776-2017</li>
-            <li>Email: michaelamoo54@gmail.com</li>
-            <li>LinkedIn: <a href="https://www.linkedin.com/in/macscsr/" target="_blank" rel="noreferrer">Link</a></li>
+            <li>Cell: <a href="tel:+17577762017">(757) 776-2017</a></li>
+            <li>Email: <a href="mailto:michaelamoo54@gmail.com">michaelamoo54@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/macscsr/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/SilentRequiem" target="_blank" rel="noopener noreferrer">GitHub</a></li>
           </ul>
-          <h2>Cover Letter</h2>
-          <p>My name is Michael Amoo, a Junior at Hampton University majoring in Cyber Security. I'm currently seeking a internship in cyber security, software, or AI.</p>
-          <p>Throughout my time at Hampton, I've taken Computer Science and Cyber courses and built skills in Java, Swift, Python, and web development. I enjoy the building side of the field, having worked on iOS apps, websites, and cyber competitions, and I've earned CodePath Honors along the way.</p>
-          <p>I am a member of the National Society of Black Engineers and Hampton's Cyber Security Club. Excited to put what I've learned into practice.</p>
+          <h2>General Cover Letter</h2>
+          <p>Dear Hiring Team,</p>
+          <p>I'm a Cyber Security student at Hampton University pursuing the Computer Science track, with an expected graduation date of May 2028. I'm seeking a Summer 2027 internship in cybersecurity, cloud infrastructure, IT systems engineering, or technology and analytics where I can apply my skills and learn from experienced professionals.</p>
+          <p>Through CodePath, I earned Honors in Intermediate Cybersecurity and Applications of AI Engineering. My Kali Linux network lab gave me hands-on practice with Nmap, host discovery, and service identification. I also built Provenance Guard, a Python application that records classification decisions in an audit log, and developed iOS projects using Swift and SwiftUI.</p>
+          <p>My experience with the National Cyber League and Hampton's Cyber Security Club has strengthened my interest in defensive security and technical problem-solving. I'm eager to contribute to a team, develop my technical skills, and learn how organizations protect and maintain their systems.</p>
+          <p>Thank you for considering my application.<br>Sincerely,<br>Michael Amoo</p>
+          <div class="intro-actions">
+            <a class="btn" href="Etc/MAres.pdf" target="_blank" rel="noopener noreferrer">View Résumé (PDF)</a>
+            <a class="btn btn--outline" href="#projects">Explore Projects</a>
+          </div>
         </div>
       </div>
     </section>
@@ -70,6 +77,16 @@
       <div class="container">
         <h2>Certificates</h2>
         <div class="cards">
+          <article class="card">
+            <img src="img/certs/codepath-cyb102-honors.webp" alt="Michael Amoo's CodePath Intermediate Cybersecurity Honors certificate, Fall 2026" loading="lazy">
+            <h3>Intermediate Cybersecurity (CYB102, Honors)</h3>
+            <p>CodePath · Fall 2026</p>
+          </article>
+          <article class="card">
+            <img src="img/certs/codepath-ai201-honors.webp" alt="Michael Amoo's CodePath Applications of AI Engineering Honors certificate, Fall 2026" loading="lazy">
+            <h3>Applications of AI Engineering (AI201, Honors)</h3>
+            <p>CodePath · Fall 2026</p>
+          </article>
           <article class="card">
             <img src="img/certs/Cyber-1.png" alt="Intro to Cybersecurity Certificate">
             <h3>Intro to Cybersecurity (Honors)</h3>
@@ -162,9 +179,11 @@
       <div class="container">
         <h2>Skills & Languages</h2>
         <ul class="skills">
-          <li><strong>Programming Languages:</strong> Java, Python, Swift, JavaScript</li>
-          <li><strong>Web & Mobile: </strong> HTML, CSS, SwiftUI</li>
-          <li><strong>Tools:</strong> Git, GitHub, IntelliJ IDEA, Xcode, Visual Studio Code, Linux</li>
+          <li><strong>Security &amp; IT:</strong> Kali Linux, Nmap, Legion, VirtualBox, host discovery, service detection, TCP/IP fundamentals</li>
+          <li><strong>Defensive security coursework:</strong> SIEM, incident response, threat hunting and Blue Team investigations (CodePath CYB102)</li>
+          <li><strong>Programming Languages:</strong> Python, Java, Swift, JavaScript</li>
+          <li><strong>Web &amp; Mobile:</strong> HTML, CSS, SwiftUI</li>
+          <li><strong>Tools &amp; Platforms:</strong> Git, GitHub Actions, REST APIs, Xcode, Visual Studio Code, IntelliJ IDEA, Linux</li>
         </ul>
       </div>
     </section>
@@ -181,14 +200,50 @@
       <div class="container">
         <h2>Projects</h2>
         <div class="cards">
-          <article class="card card--large">
-            <div class="project-banner">Portfolio Website</div>
+          <article class="card card--large card--compact">
+            <div class="project-banner">Cybersecurity Lab</div>
+            <div class="card-content">
+              <h3>Kali Linux Network Reconnaissance Lab</h3>
+              <p class="project-tech">Kali Linux · VirtualBox · Nmap · Legion</p>
+              <ul class="project-points">
+                <li>Configured an isolated virtual lab to practice host discovery, TCP port scanning and service identification.</li>
+                <li>Compared Nmap and Legion results, verified a false operating system identification and documented how service binding affects network exposure.</li>
+              </ul>
+              <a class="btn btn--outline" href="https://github.com/SilentRequiem/kali-nmap-legion-lab" target="_blank" rel="noopener noreferrer">View Lab &amp; Screenshots</a>
+            </div>
+          </article>
+          <article class="card card--large card--compact">
+            <div class="project-banner">AI Engineering</div>
+            <div class="card-content">
+              <h3>Provenance Guard (CodePath AI201)</h3>
+              <p class="project-tech">Python · REST API · JSONL</p>
+              <ul class="project-points">
+                <li>Built a text-classification service combining model and writing-style signals, with uncertainty handling and an appeals workflow.</li>
+                <li>Recorded validation failures, scores and decisions in an audit log to support review and traceability.</li>
+              </ul>
+              <a class="btn btn--outline" href="https://github.com/SilentRequiem/ai201-project4-provenance-guard-starter-v2026" target="_blank" rel="noopener noreferrer">View Code</a>
+            </div>
+          </article>
+          <article class="card card--large card--compact">
+            <div class="project-banner">iOS Development</div>
+            <div class="card-content">
+              <h3>Push N Move</h3>
+              <p class="project-tech">Swift · SwiftUI · RealityKit</p>
+              <ul class="project-points">
+                <li>Developed a 3D puzzle game and editor with action-based rewind, image-to-level generation and solution replay validation.</li>
+                <li>Documented architecture and testing, with 486 of 486 tests passing in a complete development regression run.</li>
+              </ul>
+              <a class="btn btn--outline" href="https://github.com/SilentRequiem/PushNMove" target="_blank" rel="noopener noreferrer">View Project &amp; Demo</a>
+            </div>
+          </article>
+          <article class="card card--large card--compact">
+            <div class="project-banner">Web Development</div>
             <div class="card-content">
               <h3>Portfolio Website</h3>
               <p style="opacity:.7; margin:4px 0 10px; font-size:.9rem">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript</p>
-              <p>● Won 1st place at the Hampton University Cyber Security Club Website Competition, judged on design and front-end execution.</p>
-              <p>● Designed and developed a portfolio site with custom animations, transitions, a loading screen, and background audio</p>
-              <a class="btn btn--outline" href="https://github.com/SilentRequiem/Personal-Portfolio" target="_blank" rel="noreferrer">Code</a>
+              <p>Won 1st place at the Hampton University Cyber Security Club Website Competition in September 2025, judged on design and front-end execution.</p>
+              <p>Designed and developed a responsive portfolio site with custom animations, transitions, a loading screen, and background audio.</p>
+              <a class="btn btn--outline" href="https://github.com/SilentRequiem/Personal-Portfolio" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </article>
           <article class="card card--large">
@@ -200,7 +255,7 @@
               <h3>HUCart — iOS App</h3>
               <p>● Developed a multi-view iOS shopping prototype that simulates store selection, product browsing, cart management, checkout, and order history.</p>
               <p>● Implemented shared application state and data models using SwiftUI with @State, @Binding, @EnvironmentObject, ObservableObject, and UUID-based identifiers. </p>
-              <a class="btn btn--outline" href="https://github.com/SilentRequiem/HUCart" target="_blank" rel="noreferrer">Code</a>
+              <a class="btn btn--outline" href="https://github.com/SilentRequiem/HUCart" target="_blank" rel="noopener noreferrer">Code</a>
             </div>
           </article>
           <article class="card card--full card--large">

@@ -54,15 +54,26 @@ Personal-Portfolio/
 │   ├── intro/           # Headshot and campus background
 │   └── projects/        # Project media (images, GIFs, videos)
 └── Etc/
-    └── MAres.pdf        # Resume
+    ├── MAres.pdf        # Current résumé
+    └── MAres (Before Dec 2026).pdf  # Archived résumé
 ```
 
 ---
 
+## Portfolio content
+
+- Kali Linux network reconnaissance lab: Nmap, Legion and VirtualBox
+- Provenance Guard: CodePath AI201 application, API and audit logging
+- Push N Move: Swift, SwiftUI and RealityKit puzzle game and editor
+- HUCart: SwiftUI shopping prototype
+- First-place Hampton University Cyber Security Club website competition project
+- CodePath CYB102 and AI201 Honors certificates (Fall 2026)
+- Current internship résumé at `Etc/MAres.pdf` and general cover letter on the homepage
+- Previous résumé archived at `Etc/MAres (Before Dec 2026).pdf`
+
 ## Future Improvements
 
 - Add more projects as they're completed
-- Add certificate images for remaining placeholders
 - Look into a contact form or email link
 - Consider dark/light mode toggle
 
